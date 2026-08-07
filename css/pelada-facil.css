@@ -160,7 +160,7 @@ a {
   transform: scale(1.05);
 }
 .hero {
-  background: radial-gradient(circle, #ffffff14 1px, transparent 1px), linear-gradient(rgba(0, 0, 0, 0.82), rgba(0, 0, 0, 0.82)), url(../assets/images/pelada-facil/background_campo.jpg);
+  background: radial-gradient(circle, #ffffff14 1px, transparent 1px), linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.82)), url(../assets/images/pelada-facil/background_campo.jpg);
   background-size: 10px 10px, auto, cover;
   background-position: center;
   clip-path: polygon(0 0, 100% 0, 100% 92%, 0 100%);
