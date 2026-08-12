@@ -1,400 +1,223 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mensagens de Bom Dia</title>
-  
-  <link rel="icon" type="image/png" href="../assets/favicon/bomdia.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mensagens de Bom Dia, Boa Tarde e Boa Noite para Compartilhar</title>
+    <meta name="title" content="Mensagens de Bom Dia, Boa Tarde e Boa Noite para Compartilhar">
+    <meta name="description" content="Mensagens de bom dia, boa tarde e boa noite para compartilhar no WhatsApp e redes sociais. Frases para namorada, família, amigos e status, com imagens prontas.">
+    <meta name="keywords" content="mensagens de bom dia, mensagens de boa tarde, mensagens de boa noite, frases de bom dia, mensagens para whatsapp, status, mensagens para namorada">
+    <meta name="author" content="Next World Apps">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://luccas-medina.github.io/apps/mensagens-bom-dia.html">
 
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luccas-medina.github.io/apps/mensagens-bom-dia.html">
+    <meta property="og:title" content="Mensagens de Bom Dia, Boa Tarde e Boa Noite">
+    <meta property="og:description" content="Frases e imagens prontas para alegrar o dia de quem você ama. Compartilhe no WhatsApp e redes sociais.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Mensagens de Bom Dia, Boa Tarde e Boa Noite">
+    <meta name="twitter:description" content="Frases e imagens prontas para compartilhar carinho todos os dias.">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Mensagens de Bom Dia, Boa Tarde e Boa Noite",
+        "url": "https://luccas-medina.github.io/apps/mensagens-bom-dia.html",
+        "description": "Coleção de mensagens de bom dia, boa tarde e boa noite para compartilhar no WhatsApp e redes sociais.",
+        "inLanguage": "pt-BR",
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Next World Apps",
+            "url": "https://luccas-medina.github.io/"
+        }
     }
+    </script>
 
-    :root {
-      --primary: #3366ff;
-      --primary-dark: #1f4de3;
-      --text: #1f2937;
-      --muted: #6b7280;
-      --bg: #f7f8fc;
-      --white: #ffffff;
-      --shadow: 0 15px 40px rgba(0,0,0,.08);
-      --radius: 24px;
-    }
-
-    body {
-      font-family: Arial, Helvetica, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    .container {
-      width: min(1120px, 90%);
-      margin: auto;
-    }
-
-    header {
-      padding: 24px 0;
-      background: white;
-      position: sticky;
-      top: 0;
-      z-index: 999;
-      border-bottom: 1px solid #eee;
-    }
-
-    nav {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .logo {
-      font-size: 1.5rem;
-      font-weight: bold;
-    }
-
-    .cta-btn {
-      background: var(--primary);
-      color: white;
-      text-decoration: none;
-      padding: 14px 24px;
-      border-radius: 999px;
-      font-weight: bold;
-      transition: .3s ease;
-      display: inline-block;
-    }
-
-    .cta-btn:hover {
-      background: var(--primary-dark);
-      transform: translateY(-2px);
-    }
-
-    .hero {
-      min-height: 90vh;
-      display: flex;
-      align-items: center;
-      padding: 80px 0;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 60px;
-      align-items: center;
-    }
-
-    .hero h1 {
-      font-size: clamp(2.8rem, 5vw, 4.8rem);
-      line-height: 1.05;
-      margin-bottom: 24px;
-    }
-
-    .hero p {
-      color: var(--muted);
-      font-size: 1.15rem;
-      margin-bottom: 30px;
-      max-width: 520px;
-    }
-
-    .phone-container {
-      background: white;
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-      overflow: hidden;
-    }
-
-    .carousel {
-      position: relative;
-      width: 100%;
-      height: 580px;
-      overflow: hidden;
-      border-radius: 20px;
-    }
-
-    .slides {
-      display: flex;
-      transition: transform 0.5s ease;
-    }
-
-    .slide {
-      min-width: 100%;
-      height: 580px;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      font-size: 1.2rem;
-      color: #999;
-      background: linear-gradient(135deg, #edf2ff, #dbeafe);
-      text-align: center;
-      padding: 20px;
-    }
-
-    .dots {
-      display: flex;
-      justify-content: center;
-      margin-top: 18px;
-      gap: 10px;
-    }
-
-    .dot {
-      width: 12px;
-      height: 12px;
-      border-radius: 50%;
-      background: #ccc;
-      cursor: pointer;
-    }
-
-    .dot.active {
-      background: var(--primary);
-    }
-
-    section {
-      padding: 100px 0;
-    }
-
-    .section-title {
-      text-align: center;
-      margin-bottom: 60px;
-    }
-
-    .section-title h2 {
-      font-size: 2.5rem;
-      margin-bottom: 10px;
-    }
-
-    .section-title p {
-      color: var(--muted);
-    }
-
-    .features {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
-      gap: 30px;
-    }
-
-    .card {
-      background: white;
-      padding: 32px;
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .card h3 {
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      color: var(--muted);
-    }
-
-    .download {
-      text-align: center;
-      background: white;
-      border-radius: var(--radius);
-      padding: 80px 40px;
-      box-shadow: var(--shadow);
-    }
-
-    .download h2 {
-      font-size: 2.5rem;
-      margin-bottom: 20px;
-    }
-
-    .download p {
-      color: var(--muted);
-      margin-bottom: 30px;
-    }
-
-    footer {
-      text-align: center;
-      padding: 40px;
-      color: #888;
-    }
-
-    @media (max-width: 900px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .hero {
-        text-align: center;
-      }
-
-      .hero p {
-        margin: auto auto 30px;
-      }
-
-      .carousel {
-        height: 450px;
-      }
-
-      .slide {
-        height: 450px;
-      }
-    }
-  </style>
+    <link rel="stylesheet" href="../css/grid-system.css">
+    <link rel="stylesheet" href="../css/modern-style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        :root { --app-primary: #f59e0b; --app-light: rgba(245, 158, 11, 0.12); --app-dark: #d97706; }
+        .feature-item-app { border-left: 4px solid var(--app-primary); padding-left: var(--spacing-4); }
+        .btn-download { background-color: var(--app-primary); }
+        .btn-download:hover { background-color: var(--app-dark); }
+        .quote-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: var(--spacing-4); margin-bottom: var(--spacing-6); }
+        .quote-card { background: white; border: 1px solid var(--color-gray-200); border-radius: var(--radius-lg); padding: var(--spacing-5); box-shadow: var(--shadow-md); }
+        .quote-card blockquote { font-size: var(--font-size-lg); line-height: var(--line-height-normal); color: var(--color-gray-800); margin-bottom: var(--spacing-2); font-style: italic; }
+        .quote-card cite { font-style: normal; color: var(--app-dark); font-weight: 600; font-size: var(--font-size-sm); }
+        .faq-item { background: #fffaf0; padding: var(--spacing-4); margin-bottom: var(--spacing-3); border-radius: var(--radius-md); border-left: 4px solid var(--app-primary); }
+        .faq-item h3 { color: var(--app-dark); margin-bottom: var(--spacing-2); font-size: var(--font-size-lg); }
+        .faq-item p { color: var(--color-gray-600); margin-bottom: 0; }
+    </style>
 </head>
 <body>
+    <header>
+        <nav class="container-max flex justify-between items-center main-nav">
+            <a href="../index.html" class="logo"><i class="fas fa-rocket"></i> Next World Apps</a>
+            <div class="flex items-center gap" style="gap: var(--spacing-4);"><a href="../index.html">Home</a><a href="../about.html">Sobre</a><a href="../contact.html">Contato</a><a href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app" target="_blank" rel="noopener" class="nav-cta"><i class="fab fa-google-play"></i> Baixar</a></div>
+        </nav>
+    </header>
 
-<header>
-  <div class="container">
-    <nav>
-      <div class="logo">☀️ Mensagens de Bom Dia</div>
-
-      <a 
-        class="cta-btn"
-        href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app"
-        target="_blank"
-      >
-        Baixar App
-      </a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="container hero-grid">
-
-    <div>
-      <h1>Comece o dia espalhando inspiração.</h1>
-
-      <p>
-        Encontre mensagens de bom dia, frases motivacionais,
-        reflexões e imagens lindas para compartilhar com quem você ama.
-        Inspire pessoas todos os dias.
-      </p>
-
-      <a 
-        class="cta-btn"
-        href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app"
-        target="_blank"
-      >
-        📲 Instalar Agora
-      </a>
-    </div>
-
-    <div class="phone-container">
-      <div class="carousel">
-        <div class="slides" id="slides">
-
-          <div class="slide">
-            <img src="../assets/images/dia/dia1.jpeg" alt="mensagem de bom dia" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
-          </div>
-
-          <div class="slide">
-            <img src="../assets/images/dia/dia2.jpeg" alt="mensagem de bom dia" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
-          </div>
-
-          <div class="slide">
-            <img src="../assets/images/dia/dia3.jpeg" alt="mensagem de bom dia" style="width: 100%; height: 100%; object-fit: cover; border-radius: 20px;">
-          </div>
-
+    <section class="hero hero-app">
+        <div class="container-max hero-content">
+            <span class="category-pill">☀️ Mensagens &amp; Carinho</span>
+            <h1>Mensagens de Bom Dia, Boa Tarde e Boa Noite</h1>
+            <p>Frases e imagens prontas para alegrar o dia de quem você ama — no WhatsApp, no status e nas redes sociais.</p>
+            <div class="cta-group">
+                <a href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app" target="_blank" rel="noopener" class="btn btn-primary btn-download btn-large"><i class="fab fa-google-play"></i> Baixar App de Mensagens</a>
+            </div>
         </div>
-      </div>
+    </section>
 
-      <div class="dots">
-        <div class="dot active"></div>
-        <div class="dot"></div>
-        <div class="dot"></div>
-      </div>
-    </div>
+    <main class="container-max">
+        <section class="section">
+            <h2 class="section-title">A mensagem certa na hora certa</h2>
+            <p class="text-align-center main-paragraph mx-auto">
+                Uma boa mensagem de manhã muda o clima do dia inteiro de alguém. Não é exagero: um "bom dia" que vem do coração chega antes do café e fica na memória. Por isso reunimos aqui uma coleção de mensagens para todas as partes do dia — e, no app, você ainda gera imagens prontas para compartilhar em segundos. Quer mandar carinho pra namorada, pra mãe ou pro grupo da família? Tem frase pra tudo isso abaixo.
+            </p>
+        </section>
 
-  </div>
-</section>
+        <section class="section">
+            <h2 class="section-title">Mensagens de bom dia</h2>
+            <div class="quote-grid">
+                <article class="quote-card">
+                    <blockquote>"Cada manhã é uma nova chance de fazer algo incrível. Que o seu dia seja leve e cheio de boas surpresas. Bom dia!"</blockquote>
+                    <cite>Para começar bem</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Acorda que o dia é seu! Nada de deixar os problemas decidirem como você vai viver as próximas horas. Bom dia com muita energia."</blockquote>
+                    <cite>Para os que amanhecem tarde</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"O sol nasceu de novo e, com ele, a chance de recomeçar. Não importa o que ficou para trás: hoje é um novo dia. Bom dia!"</blockquote>
+                    <cite>Para quem precisa de força</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Que seu café esteja quente, seu coração leve e sua agenda cheia de motivos para sorrir. Tenha um ótimo dia!"</blockquote>
+                    <cite>Simples e direto</cite>
+                </article>
+            </div>
+            <div class="text-align-center">
+                <a href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app" target="_blank" rel="noopener" class="btn btn-primary btn-download"><i class="fab fa-google-play"></i> Ver app de Mensagens de Bom Dia</a>
+            </div>
+        </section>
 
-<section>
-  <div class="container">
+        <section class="section">
+            <h2 class="section-title">Mensagens de boa tarde</h2>
+            <p class="text-align-center main-paragraph mx-auto">
+                A tarde é aquele meio-termo do dia: nem a animação da manhã, nem o descanso da noite. É o momento perfeito para mandar uma energia nova e ver se a pessoa precisa de uma pausa.
+            </p>
+            <div class="quote-grid">
+                <article class="quote-card">
+                    <blockquote>"A tarde já chegou na metade, mas ainda dá tempo de fazer o dia valer a pena. Energia nova pra você. Boa tarde!"</blockquote>
+                    <cite>Incentivo no meio do expediente</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Respira, toma uma água, estica o corpo. Falta pouco pro dia terminar. Boa tarde e boa coragem!"</blockquote>
+                    <cite>Para dias corridos</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Que a sua tarde seja tão boa quanto aquele pedaço de bolo no meio da semana. Curta cada momento!"</blockquote>
+                    <cite>Leve e descontraído</cite>
+                </article>
+            </div>
+            <div class="text-align-center">
+                <a href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app" target="_blank" rel="noopener" class="btn btn-primary btn-download"><i class="fab fa-google-play"></i> Ver app de Mensagens de Boa Tarde</a>
+            </div>
+        </section>
 
-    <div class="section-title">
-      <h2>Feito para inspirar seu dia</h2>
-      <p>
-        Tudo o que você precisa para começar o dia com positividade.
-      </p>
-    </div>
+        <section class="section">
+            <h2 class="section-title">Mensagens de boa noite</h2>
+            <div class="quote-grid">
+                <article class="quote-card">
+                    <blockquote>"Fecha os olhos e descansa: o dia de amanhã espera por você do seu melhor. Que os sonhos sejam bons. Boa noite!"</blockquote>
+                    <cite>Para desejar um sono tranquilo</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Nada de levar os problemas pra cama. Eles já tiveram o dia todo pra te incomodar. Solta o peso e dorme em paz. Boa noite!"</blockquote>
+                    <cite>Para mente agitada</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Valeu por mais um dia juntos. Que a noite seja do jeitinho que você precisa: tranquila, quentinha e com sono de verdade."</blockquote>
+                    <cite>Para quem você ama</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Amanhã tem mais. E você vai estar pronto. Boa noite e até logo!"</blockquote>
+                    <cite>Curto e certeiro</cite>
+                </article>
+            </div>
+            <div class="text-align-center">
+                <a href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app" target="_blank" rel="noopener" class="btn btn-primary btn-download"><i class="fab fa-google-play"></i> Ver app de Mensagens de Boa Noite</a>
+            </div>
+        </section>
 
-    <div class="features">
+        <section class="section">
+            <h2 class="section-title">Frases para a família e para o amor</h2>
+            <p class="text-align-center main-paragraph mx-auto">
+                Mensagem de parente tem jeito próprio. E mensagem pra namorada ou namorado também. Por isso vale variar o tom: às vezes a pessoa só precisa saber que você lembrou dela.
+            </p>
+            <div class="quote-grid">
+                <article class="quote-card">
+                    <blockquote>"Passando só pra lembrar que você existe e que eu te amo muito. Bom dia, família!"</blockquote>
+                    <cite>Grupo da família</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Se eu pudesse escolher uma pessoa pra começar o dia ao lado, seria você — e por isso mando essa mensagem agora. Te amo."</blockquote>
+                    <cite>Para o amor da vida</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Seu dia vai ser ótimo, porque você merece. E se não for, ainda tenho um abraço guardado pra você. Bom dia!"</blockquote>
+                    <cite>Para melhor amigo</cite>
+                </article>
+                <article class="quote-card">
+                    <blockquote>"Mãe/pai, obrigado por ser o começo de tudo. Que o seu dia seja tão especial quanto você é pra mim. Bom dia!"</blockquote>
+                    <cite>Para os pais</cite>
+                </article>
+            </div>
+        </section>
 
-      <div class="card">
-        <h3>🌅 Mensagens Diárias</h3>
-        <p>
-          Receba inspiração todos os dias com mensagens especiais.
-        </p>
-      </div>
+        <section class="section">
+            <h2 class="section-title">Dicas para mandar mensagens que tocam</h2>
+            <div class="grid grid-cols-2">
+                <div class="feature-card feature-item-app"><h3>📱 No status</h3><p>Frases curtas funcionam melhor no status do WhatsApp e do Instagram. Deixe a imagem falar e coloque a frase por cima dela.</p></div>
+                <div class="feature-card feature-item-app"><h3>🎨 Imagens prontas</h3><p>O app gera a imagem com a mensagem escrita em um fundo bonito — você só escolhe e compartilha. Sem editar nada.</p></div>
+                <div class="feature-card feature-item-app"><h3>💌 Personalize</h3><p>Adicione o nome da pessoa antes da frase. Um "Bom dia, Ana" vale muito mais do que uma mensagem genérica.</p></div>
+                <div class="feature-card feature-item-app"><h3>🔁 Varie o horário</h3><p>Alternar bom dia, boa tarde e boa noite mantém a conversa viva sem cair na rotina. A pessoa percebe que você lembra dela.</p></div>
+            </div>
+        </section>
 
-      <div class="card">
-        <h3>💖 Compartilhe Fácil</h3>
-        <p>
-          Envie frases e imagens diretamente no WhatsApp e redes sociais.
-        </p>
-      </div>
+        <section class="section">
+            <h2 class="section-title">Perguntas frequentes</h2>
+            <div class="faq-item">
+                <h3>As mensagens são gratuitas?</h3>
+                <p>Sim. O app de mensagens é gratuito e recebe novas frases e imagens com frequência.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Consigo compartilhar direto no WhatsApp?</h3>
+                <p>Sim. O app gera a imagem pronta e abre o compartilhamento direto no WhatsApp, Instagram ou em qualquer aplicativo que você escolher.</p>
+            </div>
+            <div class="faq-item">
+                <h3>Posso usar as mensagens para o meu negócio?</h3>
+                <p>Sim, para uso comum de divulgação em redes sociais. Só não reproduza a coleção completa para venda.</p>
+            </div>
+        </section>
 
-      <div class="card">
-        <h3>✨ Frases Motivacionais</h3>
-        <p>
-          Reflexões, inspiração e mensagens positivas para cada manhã.
-        </p>
-      </div>
+        <section class="section" style="text-align: center;">
+            <h2>Baixe Agora</h2>
+            <p style="margin-bottom: var(--spacing-4);">Comece hoje mesmo a alegrar o dia de quem você ama.</p>
+            <div class="cta-group">
+                <a href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app" target="_blank" rel="noopener" class="btn btn-primary btn-download btn-large"><i class="fab fa-google-play"></i> Baixar Agora</a>
+            </div>
+            <p style="margin-top: var(--spacing-3); color: var(--color-gray-600);"><b>Leia também:</b> <a href="../guides/mensagens-de-bom-dia-que-tocam.html">Mensagens de bom dia que tocam de verdade</a> — exemplos prontos para o amor, a família, os amigos e os colegas.</p>
+        </section>
+    </main>
 
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="download">
-
-      <h2>Baixe agora o Mensagens de Bom Dia</h2>
-
-      <p>
-        Inspire pessoas, compartilhe carinho e comece todos os dias com energia positiva.
-      </p>
-
-      <a 
-        class="cta-btn"
-        href="https://play.google.com/store/apps/details?id=com.mensagensbomdia.app"
-        target="_blank"
-      >
-        Baixar na Google Play
-      </a>
-
-    </div>
-  </div>
-</section>
-
-<footer>
-  © 2026 Mensagens de Bom Dia • Todos os direitos reservados.
-</footer>
-
-<script>
-  const slides = document.getElementById("slides");
-  const dots = document.querySelectorAll(".dot");
-
-  let index = 0;
-
-  function updateCarousel() {
-    slides.style.transform = `translateX(-${index * 100}%)`;
-
-    dots.forEach(dot => dot.classList.remove("active"));
-    dots[index].classList.add("active");
-  }
-
-  dots.forEach((dot, i) => {
-    dot.addEventListener("click", () => {
-      index = i;
-      updateCarousel();
-    });
-  });
-
-  setInterval(() => {
-    index = (index + 1) % dots.length;
-    updateCarousel();
-  }, 3500);
-</script>
-
+    <footer>
+        <div class="container-max">
+            <div class="footer-bottom" style="text-align: center; border-top: none;"><p>&copy; 2026 Next World Apps. Todos os direitos reservados. | <a href="../privacy-policy.html">Privacidade</a> | <a href="../terms.html">Termos</a></p></div>
+        </div>
+    </footer>
 </body>
 </html>
