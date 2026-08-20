@@ -48,11 +48,13 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2243080862412586" crossorigin="anonymous"></script>
     
     <!-- CSS Stylesheets -->
+    <link rel="stylesheet" href="css/design-system.css">
     <link rel="stylesheet" href="css/shared.css">
     <link rel="stylesheet" href="css/index.css">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <link rel="stylesheet" href="css/grid-system.css">
     <link rel="stylesheet" href="css/modern-style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
 </head>
 <body>
     <!-- ============================================
@@ -455,8 +457,8 @@
                     </div>
 
                     <div class="doces-carousel__controls">
-                        <button type="button" class="icon-button" data-carousel-control="prev" aria-label="Slide anterior">Prev</button>
-                        <button type="button" class="icon-button" data-carousel-control="next" aria-label="Próximo slide">Next</button>
+                        <button type="button" class="icon-button" data-carousel-control="prev" aria-label="Slide anterior">Anterior</button>
+                        <button type="button" class="icon-button" data-carousel-control="next" aria-label="Próximo slide">Próxima</button>
                     </div>
 
                     <div class="doces-carousel__dots">
@@ -474,32 +476,62 @@
                     <p class="eyebrow">Guias & Dicas</p>
                     <h1>Guias para aproveitar melhor nossos apps</h1>
                     <p>
-                        Aprenda a monitorar o ranking do seu app, estudar para o Detran e o Enem, organizar sorteios e muito mais.
+                        Artigos práticos sobre monitoramento de ranking, simulados, sorteios online, mensagens e fé.
                     </p>
                 </div>
             </section>
 
             <div class="container-max" style="padding: var(--spacing-8) var(--spacing-4) var(--spacing-12);">
-                <div class="grid grid-cols-3">
-                    <a href="guides/index.html" style="text-decoration:none; color:inherit;">
-                        <div class="feature-card" style="height:100%;">
-                            <h3>📈 Guia de ASO</h3>
-                            <p>Como monitorar e melhorar o ranking do seu app na Google Play, do básico ao avançado.</p>
+                <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem;">
+                    <a class="guide-card-new" href="guides/como-monitorar-ranking-seu-app-google-play.html">
+                        <div class="guide-card-new__media">
+                            <img src="seo_ranking_monitor_web/banner.png" alt="Painel do ASO Ranking Monitor"/>
+                            <span class="guide-card-new__readtime"><span class="material-symbols-outlined text-[14px]">schedule</span> 5 min</span>
+                        </div>
+                        <div class="guide-card-new__body">
+                            <div class="guide-card-new__cats">
+                                <span class="guide-card-new__cat">ASO &amp; Marketing</span>
+                            </div>
+                            <h3 class="guide-card-new__title">Como monitorar o ranking do seu app</h3>
+                            <p class="guide-card-new__desc">Aprenda a acompanhar a posição do seu aplicativo nas buscas e usar esses dados para crescer.</p>
+                            <div class="guide-card-new__cta">Ler guia <span class="material-symbols-outlined">arrow_forward</span></div>
                         </div>
                     </a>
-                    <a href="guides/index.html" style="text-decoration:none; color:inherit;">
-                        <div class="feature-card" style="height:100%;">
-                            <h3>🎓 Guia do Detran</h3>
-                            <p>Estratégias para passar na prova teórica da CNH usando simulados na rotina.</p>
+
+                    <a class="guide-card-new" href="guides/como-passar-na-prova-teorica-detran.html">
+                        <div class="guide-card-new__media">
+                            <img src="assets/images/detran/car.png" alt="Ilustração de carro para estudo da CNH"/>
+                            <span class="guide-card-new__readtime"><span class="material-symbols-outlined text-[14px]">schedule</span> 5 min</span>
+                        </div>
+                        <div class="guide-card-new__body">
+                            <div class="guide-card-new__cats">
+                                <span class="guide-card-new__cat">Estudos</span>
+                            </div>
+                            <h3 class="guide-card-new__title">Como passar na prova do Detran</h3>
+                            <p class="guide-card-new__desc">Estratégia de estudos com simulados para você chegar confiante no exame da CNH.</p>
+                            <div class="guide-card-new__cta">Ler guia <span class="material-symbols-outlined">arrow_forward</span></div>
                         </div>
                     </a>
-                    <a href="guides/index.html" style="text-decoration:none; color:inherit;">
-                        <div class="feature-card" style="height:100%;">
-                            <h3>💬 Guia de Mensagens</h3>
-                            <p>Como mandar mensagens de bom dia que tocam de verdade — sem cair no clichê.</p>
+
+                    <a class="guide-card-new" href="guides/mensagens-de-bom-dia-que-tocam.html">
+                        <div class="guide-card-new__media">
+                            <img src="assets/images/bom-dia/banner.png" alt="Mensagem de bom dia com fundo colorido"/>
+                            <span class="guide-card-new__readtime"><span class="material-symbols-outlined text-[14px]">schedule</span> 4 min</span>
+                        </div>
+                        <div class="guide-card-new__body">
+                            <div class="guide-card-new__cats">
+                                <span class="guide-card-new__cat">Mensagens</span>
+                            </div>
+                            <h3 class="guide-card-new__title">Mensagens de bom dia que tocam</h3>
+                            <p class="guide-card-new__desc">Aprenda a escrever e compartilhar mensagens que fazem diferença no dia de quem você ama.</p>
+                            <div class="guide-card-new__cta">Ler guia <span class="material-symbols-outlined">arrow_forward</span></div>
                         </div>
                     </a>
                 </div>
+<!-- 
+                <div style="text-align: center; margin-top: 2.5rem;">
+                    <a href="guides/index.html" style="color: var(--color-primary); font-weight: 600; font-size: var(--font-label-lg); text-decoration: none; display: inline-flex; align-items: center; gap: 0.25rem;">Ver todos os guias <span class="material-symbols-outlined" style="font-size: 18px; transition: transform 150ms ease;">arrow_forward</span></a>
+                </div> -->
             </div>
         </section>
     </div>
@@ -654,6 +686,18 @@
                 update();
             });
         })(document);
+    </script>
+    <script>
+        const words = document.querySelectorAll('[data-orbit-word]');
+        let index = 0;
+
+        setInterval(() => {
+        words[index].classList.remove('is-active');
+
+        index = (index + 1) % words.length;
+
+        words[index].classList.add('is-active');
+        }, 2000);
     </script>
 
     <!-- ============================================
