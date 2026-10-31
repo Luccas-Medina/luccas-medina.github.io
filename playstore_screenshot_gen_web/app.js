@@ -198,7 +198,6 @@
         saturationOut: $("saturationOut"),
         blurInput: $("blurInput"),
         blurOut: $("blurOut"),
-        backgroundInput: $("backgroundInput"),
         formatSelect: $("formatSelect"),
 
         rotateBtn: $("rotateBtn"),
@@ -1920,11 +1919,12 @@
         if (state.generating) return;
 
         const translations = validTranslations();
-        const images = state.images.slice();
+        const activeImg = activeImage();
+        const images = activeImg ? [activeImg] : [];
         const settings = cloneSettings(state.settings);
 
         if (!images.length) {
-            showToast("Adicione pelo menos uma imagem.", "danger");
+            showToast("Selecione uma imagem para gerar o lote.", "danger");
             return;
         }
         if (!translations.length) {
@@ -2128,7 +2128,6 @@
         els.contrastInput.value = String(settings.edits.contrast);
         els.saturationInput.value = String(settings.edits.saturation);
         els.blurInput.value = String(settings.edits.blur);
-        els.backgroundInput.value = settings.edits.background;
 
         updateOutputs();
     }
@@ -2406,11 +2405,6 @@
         els.blurInput.addEventListener("input", function () {
             state.settings.edits.blur = Number(els.blurInput.value);
             updateOutputs();
-            schedulePreview();
-        });
-
-        els.backgroundInput.addEventListener("input", function () {
-            state.settings.edits.background = els.backgroundInput.value;
             schedulePreview();
         });
 
