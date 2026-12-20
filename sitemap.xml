@@ -1,189 +1,190 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
     <url>
         <loc>https://luccas-medina.github.io/</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>1.0</priority>
     </url>
-
     <url>
-        <loc>https://luccas-medina.github.io/apps/mensagens-bom-dia.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <loc>https://luccas-medina.github.io/apps/frases.html</loc>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
-        <loc>https://luccas-medina.github.io/apps/frases.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <loc>https://luccas-medina.github.io/apps/mensagens-bom-dia.html</loc>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/apps/outros-apps.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/guides/index.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.9</priority>
     </url>
-
-    <url>
-        <loc>https://luccas-medina.github.io/playstore_screenshot_gen_web/</loc>
-        <lastmod>2026-10-31</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/apps/seo-ranking-monitor.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/apps/roleta-da-sorte.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/apps/bingo-digital.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/apps/pelada-facil.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
     <url>
         <loc>https://luccas-medina.github.io/apps/biblia-facil-online.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/apps/biblia-sagrada.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
-        <loc>https://luccas-medina.github.io/apps/versos-biblicos.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <loc>https://luccas-medina.github.io/apps/bingo-digital.html</loc>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/apps/chaveiro-pix.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/apps/livro-receitas.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/apps/simulado-detran.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>weekly</changefreq>
-        <priority>0.8</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/apps/simulado-enem.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/apps/game-master-companion.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/apps/livro-receitas.html</loc>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/apps/mensagens-aniversario.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/apps/mensagens-natal.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/apps/pelada-facil.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/apps/roleta-da-sorte.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/apps/seo-ranking-monitor.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/apps/simulado-detran.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/apps/simulado-enem.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/apps/versos-biblicos.html</loc>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/games/cowboy_vs_mage/index.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>weekly</changefreq>
         <priority>0.8</priority>
     </url>
-
     <url>
-        <loc>https://luccas-medina.github.io/guides/como-monitorar-ranking-seu-app-google-play.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
+        <loc>https://luccas-medina.github.io/playstore_screenshot_gen_web/</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/roleta_da_sorte_web/index.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/seo_ranking_monitor_web/index.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>weekly</changefreq>
+        <priority>0.8</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/guides/aso-para-iniciantes.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/guides/como-fazer-sorteio-online-justo.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/guides/mensagens-de-bom-dia-que-tocam.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.7</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/guides/como-passar-na-prova-teorica-detran.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/guides/como-criar-rotina-versiculo-do-dia.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.7</priority>
     </url>
-
+    <url>
+        <loc>https://luccas-medina.github.io/guides/como-fazer-sorteio-online-justo.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/guides/como-monitorar-ranking-seu-app-google-play.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/guides/como-passar-na-prova-teorica-detran.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
+    <url>
+        <loc>https://luccas-medina.github.io/guides/mensagens-de-bom-dia-que-tocam.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.7</priority>
+    </url>
     <url>
         <loc>https://luccas-medina.github.io/about.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/contact.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.5</priority>
-    </url>
-    <url>
-        <loc>https://luccas-medina.github.io/privacy-policy.html</loc>
-        <lastmod>2026-08-11</lastmod>
-        <changefreq>monthly</changefreq>
-        <priority>0.4</priority>
     </url>
     <url>
         <loc>https://luccas-medina.github.io/flip-coin-duel-privacy-policy.html</loc>
@@ -192,10 +193,15 @@
         <priority>0.4</priority>
     </url>
     <url>
-        <loc>https://luccas-medina.github.io/terms.html</loc>
-        <lastmod>2026-08-11</lastmod>
+        <loc>https://luccas-medina.github.io/privacy-policy.html</loc>
+        <lastmod>2026-12-10</lastmod>
         <changefreq>monthly</changefreq>
         <priority>0.4</priority>
     </url>
-
+    <url>
+        <loc>https://luccas-medina.github.io/terms.html</loc>
+        <lastmod>2026-12-10</lastmod>
+        <changefreq>monthly</changefreq>
+        <priority>0.4</priority>
+    </url>
 </urlset>
