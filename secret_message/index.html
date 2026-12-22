@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Reached only from the links of the app Texto Secreto. No ads and no
+       analytics on this page: they could record what follows the #. -->
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#561490">
+  <meta property="og:title" content="🔒 Mensagem secreta · Secret message">
+  <title>Texto Secreto</title>
+  <link rel="icon" type="image/png" href="../assets/favicon/index-icon.png">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      padding: 16px; background: #561490; color: #222; font: 18px/1.5 system-ui, sans-serif;
+    }
+    main { width: 100%; max-width: 480px; padding: 24px; border-radius: 16px; background: #fff; }
+    h1 { margin: 0 0 16px; font-size: 24px; color: #561490; }
+    [hidden] { display: none; }
+    #message { margin: 0; font-size: 22px; white-space: pre-wrap; overflow-wrap: anywhere; }
+    label { display: block; margin-bottom: 4px; }
+    input, button { width: 100%; padding: 12px; border-radius: 12px; font: inherit; }
+    input { border: 1px solid #777; }
+    button { margin-top: 12px; border: 0; background: #561490; color: #fff; font-weight: 600; cursor: pointer; }
+    button:disabled { opacity: .6; }
+    #error { margin: 12px 0 0; color: #b3261e; }
+    footer { margin-top: 24px; padding-top: 16px; border-top: 1px solid #ddd; font-size: 15px; color: #555; }
+    footer a { color: #561490; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1 data-text="title"></h1>
+    <form id="form" hidden>
+      <label for="password" data-text="password"></label>
+      <input id="password" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" required>
+      <button id="read" data-text="read"></button>
+    </form>
+    <p id="message" aria-live="polite" hidden></p>
+    <p id="error" role="alert" hidden></p>
+    <footer>
+      <span data-text="privacy"></span>
+      <a href="https://play.google.com/store/apps/details?id=com.texto_secreto_secret_message.app" data-text="app"></a>
+    </footer>
+    <noscript>JavaScript</noscript>
+  </main>
+  <script type="module">
+    import { decodeSecret, isLocked, readMessage } from './secret.js';
+
+    const TEXTS = {
+      pt: {
+        lang: 'pt-BR', title: '🔒 Mensagem secreta', password: 'Senha', read: 'Ler mensagem',
+        wrong: 'Senha errada ou link incompleto. Confira maiúsculas e minúsculas.',
+        missing: 'Este link está incompleto. Peça para enviarem de novo.',
+        privacy: 'A mensagem é aberta neste navegador e não passa por nenhum servidor.',
+        app: 'Responda com o app Texto Secreto',
+      },
+      en: {
+        lang: 'en', title: '🔒 Secret message', password: 'Password', read: 'Read message',
+        wrong: 'Wrong password or incomplete link. Check capital letters.',
+        missing: 'This link is incomplete. Ask for it again.',
+        privacy: 'The message is opened in this browser and never goes through a server.',
+        app: 'Reply with the Secret Message app',
+      },
+      es: {
+        lang: 'es', title: '🔒 Mensaje secreto', password: 'Contraseña', read: 'Leer mensaje',
+        wrong: 'Contraseña incorrecta o enlace incompleto. Revisa mayúsculas y minúsculas.',
+        missing: 'Este enlace está incompleto. Pide que te lo envíen otra vez.',
+        privacy: 'El mensaje se abre en este navegador y no pasa por ningún servidor.',
+        app: 'Responde con la app Mensaje Secreto',
+      },
+    };
+    const text = navigator.languages.map((l) => TEXTS[l.slice(0, 2).toLowerCase()]).find(Boolean) ?? TEXTS.en;
+    const $ = (id) => document.getElementById(id);
+
+    document.documentElement.lang = text.lang;
+    for (const element of document.querySelectorAll('[data-text]')) {
+      element.textContent = text[element.dataset.text];
+    }
+
+    let secret;
+
+    function show(id, value) {
+      for (const other of ['message', 'error']) $(other).hidden = other !== id;
+      if (id) $(id).textContent = value;
+    }
+
+    async function start() {
+      secret = decodeSecret(location.hash.slice(1));
+      $('password').value = '';
+      $('form').hidden = !secret || !isLocked(secret);
+      show(null);
+      if (!$('form').hidden) return $('password').focus();
+      const message = secret && (await readMessage(secret));
+      if (message == null) show('error', text.missing);
+      else show('message', message);
+    }
+
+    $('form').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      $('read').disabled = true;
+      const message = await readMessage(secret, $('password').value.trim());
+      $('read').disabled = false;
+      if (message == null) return show('error', text.wrong);
+      $('form').hidden = true;
+      show('message', message);
+    });
+
+    addEventListener('hashchange', start);
+    start();
+  </script>
+</body>
+</html>
