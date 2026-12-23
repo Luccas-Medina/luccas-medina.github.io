@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<!-- Gerado por app_tools/web/build_links.py (#2600). Não editar aqui: a próxima publicação sobrescreve. -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Apps em fase de testes | Next World Apps</title>
+    <meta name="description" content="Participe dos testes dos próximos aplicativos da Next World Apps na Google Play.">
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#faf9fd" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#101412" media="(prefers-color-scheme: dark)">
+    <link rel="canonical" href="https://luccas-medina.github.io/testers.html">
+    <link rel="icon" type="image/png" href="assets/favicon/index-icon.png">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://luccas-medina.github.io/testers.html">
+    <meta property="og:title" content="Apps em fase de testes">
+    <meta property="og:description" content="Participe dos testes dos próximos aplicativos da Next World Apps na Google Play.">
+    <meta property="og:image" content="https://luccas-medina.github.io/assets/images/links/share.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap">
+    <link rel="stylesheet" href="css/design-system.css">
+    <link rel="stylesheet" href="css/links.css">
+</head>
+<body>
+<header class="page intro">
+<h1>Apps em fase de testes</h1>
+</header>
+<main class="page empty">
+<p>Nenhum app está em teste agora. Enquanto isso, conheça os que já estão na Google Play.</p>
+<a class="button main" href="links.html">Ver os aplicativos</a>
+</main>
+<footer class="page">
+    <a href="./">Next World Apps</a>
+    <a href="privacy-policy.html">Política de privacidade</a>
+</footer>
+<script>
+(function () {
+    // ?src=instagram: the Play install report then says which network the visit came from.
+    var src = (new URLSearchParams(location.search).get('src') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '');
+    if (src) document.querySelectorAll('a[href*="utm_source%3D"]').forEach(function (a) {
+        a.href = a.href.replace(/utm_source%3D[a-z0-9_-]+/, 'utm_source%3D' + src.slice(0, 30));
+    });
+
+    var search = document.querySelector('.search');
+    if (!search) return;
+    var input = search.querySelector('input'), nav = document.querySelector('.groups');
+    var none = document.querySelector('.none'), groups = document.querySelectorAll('.group');
+    var plain = function (s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); };
+    search.hidden = false;
+    input.addEventListener('input', function () {
+        var words = plain(input.value).split(/\s+/).filter(Boolean), found = 0;
+        groups.forEach(function (group) {
+            var count = group.querySelector('h2 span'), title = count.previousSibling.textContent, shown = 0;
+            group.querySelectorAll('li').forEach(function (li) {
+                var text = plain(li.textContent + ' ' + title);
+                li.hidden = !words.every(function (w) { return text.indexOf(w) >= 0; });
+                if (!li.hidden) shown++;
+            });
+            count.textContent = shown;
+            group.hidden = !shown;
+            found += shown;
+        });
+        nav.hidden = words.length > 0;
+        none.hidden = found > 0;
+    });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,370 @@
+/* links.html and testers.html (#2600). Tokens come from design-system.css, loaded first.
+   Source: app_tools/web/links/links.css; edit it there, the next publish overwrites this copy. */
+:root {
+    color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-background: #101412;
+        --color-on-background: #e1e3df;
+        --color-on-surface: #e1e3df;
+        --color-on-surface-variant: #b5c0b9;
+        --color-outline: #88938b;
+        --color-outline-variant: #2f3833;
+        --color-surface-container-lowest: #181d1a;
+        --color-surface-container-low: #181d1a;
+        --color-surface-container-high: #262d29;
+        --color-primary: #71daac;
+        --color-on-primary: #003825;
+    }
+}
+
+html {
+    scroll-padding-top: 64px;
+}
+
+body {
+    overflow-x: clip;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+:focus-visible {
+    outline: 3px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: var(--radius-lg);
+}
+
+.page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 var(--spacing-margin-mobile);
+}
+
+/* ---------- header: the real app icons, tilted, fading into the page */
+.mosaic {
+    height: clamp(180px, 24vw, 320px);
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(#000 15%, transparent 90%);
+    mask-image: linear-gradient(#000 15%, transparent 90%);
+}
+
+.mosaic div {
+    --size: max(60px, 11.5vw);
+    display: grid;
+    grid-template-columns: repeat(9, var(--size));
+    gap: calc(var(--size) * .18);
+    justify-content: center;
+    transform: translateY(calc(var(--size) * -.55)) rotate(-8deg);
+}
+
+.mosaic img {
+    width: 100%;
+    height: auto;
+    border-radius: 22%;
+}
+
+.intro {
+    position: relative;
+    margin-top: 40px;
+}
+
+.mosaic + .intro {
+    margin-top: -12px;
+}
+
+h1 {
+    font-size: clamp(30px, 8vw, 44px);
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -.025em;
+    text-wrap: balance;
+}
+
+.intro > p {
+    max-width: 56ch;
+    margin-top: 8px;
+    font-size: 17px;
+    line-height: 1.5;
+    color: var(--color-on-surface-variant);
+    text-wrap: pretty;
+}
+
+.profiles {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    margin-top: 8px;
+}
+
+.profiles a {
+    padding: 10px 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--color-primary);
+    text-underline-offset: 3px;
+}
+
+.search {
+    display: block;
+    margin-top: 12px;
+}
+
+.search input {
+    width: 100%;
+    height: 52px;
+    padding: 0 18px;
+    border: 1px solid var(--color-outline);
+    border-radius: 26px;
+    background: var(--color-surface-container-lowest);
+    color: var(--color-on-surface);
+    font: inherit;
+    font-size: 16px;
+}
+
+.search input::placeholder {
+    color: var(--color-on-surface-variant);
+    opacity: 1;
+}
+
+/* ---------- categories: stay on screen while the list scrolls */
+.groups {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    margin-top: 8px;
+    background: var(--color-background);
+}
+
+.groups div {
+    display: flex;
+    gap: 8px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.groups a {
+    flex: none;
+    padding: 9px 14px;
+    border: 1px solid var(--color-outline-variant);
+    border-radius: 20px;
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 500;
+    text-decoration: none;
+}
+
+/* ---------- app list */
+.group {
+    margin-top: 28px;
+}
+
+.group h2 {
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 700;
+    letter-spacing: -.01em;
+}
+
+.group h2 span {
+    margin-left: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0;
+    color: var(--color-on-surface-variant);
+}
+
+.group ul,
+.tests {
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.group ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+    column-gap: 40px;
+}
+
+.group li a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 100%;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--color-surface-container-high);
+    text-decoration: none;
+}
+
+.app img {
+    flex: none;
+    width: 56px;
+    height: 56px;
+    border-radius: 13px;
+}
+
+.app b {
+    display: block;
+    font-size: 16px;
+    line-height: 22px;
+    font-weight: 600;
+}
+
+.app small {
+    display: block;
+    margin-top: 1px;
+    font-size: 14px;
+    line-height: 19px;
+    color: var(--color-on-surface-variant);
+}
+
+.group li a > span {
+    flex: 1;
+    min-width: 0;
+}
+
+.group li a:active {
+    background: var(--color-surface-container-low);
+}
+
+@media (hover: hover) {
+    .group li a:hover b,
+    .groups a:hover {
+        color: var(--color-primary);
+    }
+}
+
+.none {
+    margin-top: 32px;
+    font-size: 16px;
+    color: var(--color-on-surface-variant);
+}
+
+/* ---------- testers.html */
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+    gap: 16px 32px;
+    margin: 28px 0 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: step;
+}
+
+.steps li {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    align-content: start;
+    column-gap: 12px;
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--color-on-surface-variant);
+    counter-increment: step;
+}
+
+.steps li::before {
+    content: counter(step);
+    grid-row: span 2;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+    font-weight: 700;
+    line-height: 32px;
+    text-align: center;
+}
+
+.steps b {
+    color: var(--color-on-surface);
+    font-weight: 600;
+}
+
+.tests {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 400px), 1fr));
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.tests li {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 16px;
+    border-radius: 20px;
+    background: var(--color-surface-container-low);
+}
+
+.tests .app {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.button {
+    flex: 1 1 auto;
+    padding: 12px 18px;
+    border: 1px solid var(--color-primary);
+    border-radius: 24px;
+    color: var(--color-primary);
+    font-size: 15px;
+    line-height: 20px;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+}
+
+.button.main {
+    background: var(--color-primary);
+    color: var(--color-on-primary);
+}
+
+.empty {
+    margin-top: 32px;
+}
+
+.empty p {
+    max-width: 48ch;
+    margin-bottom: 16px;
+    font-size: 17px;
+    line-height: 1.5;
+}
+
+.empty .button {
+    display: inline-block;
+}
+
+footer.page {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    font-size: 14px;
+    color: var(--color-on-surface-variant);
+}
+
+footer a {
+    padding: 10px 0;
+    text-underline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
